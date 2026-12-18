@@ -1,0 +1,7 @@
+DAY 21 - BEAUTIFULSOUP STUDENT ATTENDANCE WEB SOURCING
+Synthetic benchmark only; not data scraped from a real school portal.
+Records processed: 45,000
+Processing/parse time: 0.2567 seconds
+End-to-end runtime: 0.3421 seconds
+Status summary: absent=4357, excused=885, late=2756, present=37002
+Output: outputs/student_attendance.csv
